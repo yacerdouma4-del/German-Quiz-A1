@@ -15,5 +15,5 @@ android.minapi = 21
 android.build_tools_version = 33.0.2
 
 [buildozer]
-log_level = 2
+log_level = 1
 warn_on_root = 1
