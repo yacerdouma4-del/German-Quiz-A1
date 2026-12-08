@@ -24,9 +24,11 @@ jobs:
           pip install --upgrade pip wheel setuptools
           pip install cython==0.29.36 virtualenv buildozer
 
-      - name: Install Android Build-Tools 34.0.0
+      - name: Fix Android SDK path for Buildozer
         run: |
           yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "build-tools;34.0.0" "platforms;android-33"
+          mkdir -p $ANDROID_HOME/tools
+          ln -sfn $ANDROID_HOME/cmdline-tools/latest/bin $ANDROID_HOME/tools/bin
 
       - name: Build with Buildozer
         run: |
