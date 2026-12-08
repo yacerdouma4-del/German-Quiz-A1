@@ -13,8 +13,8 @@ android.accept_sdk_license = True
 android.api = 33
 android.minapi = 21
 android.ndk = 25b
+android.build_tools_version = 34.0.0
 android.sdk_path = /usr/local/lib/android/sdk
-android.skip_update = True
 p4a.branch = develop
 
 [buildozer]
